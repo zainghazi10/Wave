@@ -1,0 +1,90 @@
+{
+  "chats": [
+    {
+      "id": "3539a5a3-75dd-40f3-9ffa-00b2aecff6a2",
+      "userId": "dev-user-id",
+      "title": "hi",
+      "createdAt": "2025-10-31T11:33:14.223Z",
+      "updatedAt": "2025-10-31T11:33:14.223Z"
+    },
+    {
+      "id": "23b49be2-675b-454b-9cac-02b1c4ff1106",
+      "userId": "dev-user-id",
+      "title": "hi",
+      "createdAt": "2025-10-31T11:33:53.026Z",
+      "updatedAt": "2025-10-31T11:33:53.026Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "40958527-2457-4136-8e67-3f2ed6fc8fea",
+      "chatId": "3539a5a3-75dd-40f3-9ffa-00b2aecff6a2",
+      "role": "user",
+      "parts": [
+        {
+          "type": "text",
+          "text": "hi"
+        }
+      ],
+      "createdAt": "2025-10-31T11:33:14.224Z",
+      "updatedAt": "2025-10-31T11:33:14.224Z"
+    },
+    {
+      "id": "6131a290-975a-4ac4-8c17-41d7cf1191c7",
+      "chatId": "3539a5a3-75dd-40f3-9ffa-00b2aecff6a2",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "Hello! I'm Wave AI, your note-taking assistant. How can I help you today?\n",
+          "state": "done"
+        }
+      ],
+      "createdAt": "2025-10-31T11:33:15.572Z",
+      "updatedAt": "2025-10-31T11:33:15.572Z"
+    },
+    {
+      "id": "fd4ef475-56b0-4998-8d25-5af199c54fff",
+      "chatId": "23b49be2-675b-454b-9cac-02b1c4ff1106",
+      "role": "user",
+      "parts": [
+        {
+          "type": "text",
+          "text": "hi"
+        }
+      ],
+      "createdAt": "2025-10-31T11:33:53.028Z",
+      "updatedAt": "2025-10-31T11:33:53.028Z"
+    },
+    {
+      "id": "d85aebc7-f12d-43f8-9f36-56ed75fe7975",
+      "chatId": "23b49be2-675b-454b-9cac-02b1c4ff1106",
+      "role": "assistant",
+      "parts": [
+        {
+          "type": "step-start"
+        },
+        {
+          "type": "text",
+          "text": "Hello! I'm Wave AI, your note-taking assistant. How can I help you today?\n",
+          "state": "done"
+        }
+      ],
+      "createdAt": "2025-10-31T11:33:55.299Z",
+      "updatedAt": "2025-10-31T11:33:55.299Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "00263d39-fa88-4e26-86e3-9343748c3559",
+      "title": "© CREEPXR - Zain",
+      "content": "Hi!",
+      "userId": "dev-user-id",
+      "createdAt": "2025-10-31T11:34:12.963Z",
+      "updatedAt": "2025-10-31T11:35:10.306Z"
+    }
+  ]
+}
